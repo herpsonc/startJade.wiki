@@ -49,3 +49,13 @@ For sake of clarity in the source code, I do not activate the sniffer and let yo
 1. Do the same for the others agents.
 
 You can then press a key in the console and you will see the message passing both in the console and in the sniffeur's GUI.
+
+In the case of example 1, the console shows you the following messages:
+
+
+    Starting agents...
+    the sender agent Agent0 is started
+    ----> Message sent to ( agent-identifier :name Agent1@127.0.0.1:8888/JADE ) ,content= 1
+    the receiver agent Agent1 is started
+    <----Message received from Agent0 ,content= 1
+    Agents started...
