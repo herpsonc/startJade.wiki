@@ -60,4 +60,4 @@ In the case of example 1, the console shows you the following messages:
     <----Message received from Agent0 ,content= 1
     Agents started...
 
-You can select the example to trigger by changing the value of the _EXAMPLE_TO_RUN_ variable in the _Principal.java_ class.
+You can choose the example to trigger by changing the value of the _EXAMPLE_TO_RUN_ variable in the _Principal.java_ class.
